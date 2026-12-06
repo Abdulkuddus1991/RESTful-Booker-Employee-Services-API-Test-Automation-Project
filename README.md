@@ -1,5 +1,4 @@
 
-
 ## RESTful-Booker-Employee-Services-API-Test-Automation-Project
 
 ## Project Overview
@@ -48,11 +47,11 @@ npm i dotenv
 
 # Automation photos
 
-<img width="424" height="419" alt="8 Screenshot 2026-04-06 194151" src="https://github.com/user-attachments/assets/43395973-9097-4818-8197-396574e1721b" />
+<img width="224" height="250" alt="8 Screenshot 2026-04-06 194151" src="https://github.com/user-attachments/assets/43395973-9097-4818-8197-396574e1721b" />
 
-<img width="424" height="299" alt="9 Screenshot 2026-04-06 194253" src="https://github.com/user-attachments/assets/bd126f31-de35-4342-8372-efc17af768cc" />
+<img width="224" height="250" alt="9 Screenshot 2026-04-06 194253" src="https://github.com/user-attachments/assets/bd126f31-de35-4342-8372-efc17af768cc" />
 
-<img width="424" height="215" alt="10 Screenshot 2026-04-06 194410" src="https://github.com/user-attachments/assets/5c818610-c637-4e6d-ab7d-466b46456619" />
+<img width="224" height="250" alt="10 Screenshot 2026-04-06 194410" src="https://github.com/user-attachments/assets/5c818610-c637-4e6d-ab7d-466b46456619" />
 
 
 
