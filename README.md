@@ -10,10 +10,19 @@ This portfolio project validates end‑to‑end CRUD (Create, Read, Update, Dele
 - Newman – Command‑line automated collection execution and test report generation
 - JavaScript – Implementation of test assertions and business validations
 - Node.js – Runtime environment for Newman execution
-- GitHub – Version control, project documentation and portfolio presentation 
+- GitHub – Version control, project documentation and portfolio presentation
+
+  
+ ## Key Functional Scope    
+- Create new employee records by submitting valid request payloads
+- Retrieve and search employee details to confirm successful record creation
+- Update existing employee information and validate modified data consistency
+- Remove employee records and verify successful deletion
+- Validate negative test scenarios including invalid payloads, missing mandatory fields and improper endpoints to assess robust error handling
+ 
 ## prerequisite
 - node.js
-## Api Documentation [Employee api documentation](https://documenter.getpostman.com/view/51546673/2sBXigNZps)
+## API Documentation [Employee api documentation](https://documenter.getpostman.com/view/51546673/2sBXigNZps)
 ## How to  Run the project
 ```bash
 npm init -y
