@@ -6,15 +6,11 @@
 This portfolio project validates end‑to‑end CRUD (Create, Read, Update, Delete) business workflows for employee management RESTful APIs. The primary objective is to verify the functional correctness of each API endpoint, validate response payloads, HTTP status codes, error handling behaviour, and ensure the services reliably support core employee administration business requirements
 
 ## Tools and Technologies
-- Postman → API request creation & testing
-- Newman → Command-line execution & reporting
-- JavaScript → Writing test scripts & assertions
-- GitHUb → Version control & project presentation
 - Postman – API request design, manual and collection‑based functional testing
--Newman – Command‑line automated collection execution and test report generation
--JavaScript – Implementation of test assertions and business validations
--Node.js – Runtime environment for Newman execution
--GitHub – Version control, project documentation and portfolio presentation 
+- Newman – Command‑line automated collection execution and test report generation
+- JavaScript – Implementation of test assertions and business validations
+- Node.js – Runtime environment for Newman execution
+- GitHub – Version control, project documentation and portfolio presentation 
 ## prerequisite
 - node.js
 ## Api Documentation [Employee api documentation](https://documenter.getpostman.com/view/51546673/2sBXigNZps)
