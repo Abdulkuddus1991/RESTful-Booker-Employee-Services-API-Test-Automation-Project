@@ -1,5 +1,5 @@
 
-## RESTful-Booker-Employee-Services-API-Test-Automation-Project
+## RESTful Booker Employee Services API Test Automation Project
 
 ## Project Overview
 This portfolio project validates end‑to‑end CRUD (Create, Read, Update, Delete) business workflows for employee management RESTful APIs. The primary objective is to verify the functional correctness of each API endpoint, validate response payloads, HTTP status codes, error handling behaviour, and ensure the services reliably support core employee administration business requirements
