@@ -1,6 +1,7 @@
 
 
-## Empolyee Api project with newman report
+## RESTful-Booker-Employee-Services-API-Test-Automation-Project
+
 ## About this project
 This is empolyee api project so here create,update,screach and deleting data.
 ## Tools and Technologies
