@@ -3,7 +3,8 @@
 ## RESTful-Booker-Employee-Services-API-Test-Automation-Project
 
 ## About this project
-This is empolyee api project so here create,update,screach and deleting data.
+This portfolio project validates end‑to‑end CRUD (Create, Read, Update, Delete) business workflows for employee management RESTful APIs. The primary objective is to verify the functional correctness of each API endpoint, validate response payloads, HTTP status codes, error handling behaviour, and ensure the services reliably support core employee administration business requirements
+
 ## Tools and Technologies
 - Postman → API request creation & testing
 - Newman → Command-line execution & reporting
